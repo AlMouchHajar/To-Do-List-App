@@ -1,0 +1,10 @@
+/*.completed {
+  text-decoration: line-through;
+  color: gray;
+}*/
+#imp{
+    margin-top: 80px !important;
+}
+.status:hover {
+  opacity: 0.8;
+}
